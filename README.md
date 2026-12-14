@@ -1,8 +1,8 @@
 # 📈 Real-Time Stock Market Dashboard
 
-A web dashboard that tracks and visualizes live stock market data, built during my internship at CODTECH.
+A web dashboard that tracks and visualizes live stock market data, built during my internship at codec technologies .
 
-**Live demo:** <add your Streamlit Cloud link here>
+**Live demo:** https://stock-dashboard-svft5mrxezwwzakhdubap7.streamlit.app/
 
 ## Features
 - Search any stock by ticker (US stocks like `AAPL`, Indian stocks like `RELIANCE.NS`)
@@ -21,7 +21,7 @@ A web dashboard that tracks and visualizes live stock market data, built during 
 
 ## Run Locally
 ```bash
-git clone https://github.com/<your-username>/stock-dashboard.git
+git clone https://github.com/leelaaishwaryaseeralan2007-oss/stock-dashboard.git
 cd stock-dashboard
 pip install -r requirements.txt
 streamlit run app.py
@@ -32,8 +32,9 @@ Then open http://localhost:8501 in your browser.
 - **SMA (Simple Moving Average):** the average closing price over the last N candles. It smooths out noise to show the trend.
 - **RSI (Relative Strength Index):** compares average gains to average losses over 14 candles. Above 70 suggests overbought, below 30 suggests oversold.
 
-## Screenshots
-<add a screenshot here>
+
+
+
 
 ## Disclaimer
 For educational purposes only. Not financial advice.
